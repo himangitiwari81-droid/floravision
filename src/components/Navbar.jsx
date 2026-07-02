@@ -1,10 +1,10 @@
-import logo from "../assets/images/logo.png";
+import logo from "../assets/images/floravision.png";
 import { Search, ShoppingCart, User, Menu } from "lucide-react";
 
 function Navbar() {
   return (
     <nav className="bg-[#132315] text-white">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-5">
+      <div className="max-w-7xl mx-auto flex items-start justify-between px-8 py-5">
 
         {/* Logo */}
         <div className="flex items-center">

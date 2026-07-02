@@ -1,7 +1,7 @@
 // Pehle, ensure kijiye ki aapne safe images import ki hain (profile face-shots).
-import review1 from "../assets/images/review1.png"; // Use clean avatar images
-import review2 from "../assets/images/review2.png";
-import review3 from "../assets/images/review3.png";
+import review1 from "../assets/images/shally.png"; // Use clean avatar images
+import review2 from "../assets/images/lula.png";
+import review3 from "../assets/images/carol.png";
 
 function CustomerReviews() {
   const reviews = [
@@ -57,7 +57,7 @@ function CustomerReviews() {
                   <img
                     src={item.image}
                     alt={item.name}
-                    className="w-full h-full object-cover"
+                    className="w-full h-[166px] object-cover"
                   />
                 </div>
                 <div>

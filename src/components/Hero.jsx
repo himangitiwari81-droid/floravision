@@ -113,8 +113,8 @@ h-[200px]
           <div
             className="
               absolute
-              left-[60px]
-top-[500px]
+              left-[-530px]
+top-[626px]
               
               bg-white/10
               backdrop-blur-xl

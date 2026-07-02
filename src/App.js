@@ -5,6 +5,7 @@ import TopSelling from "./sections/TopSelling";
 import CustomerReviews from "./sections/CustomerReviews";
 import O2Plants from "./sections/O2plants";
 import Footer from "./components/Footer";
+import o2plant from './assets/images/image.png';
 
 function App() {
   return (
@@ -15,6 +16,11 @@ function App() {
         <TrendingPlants />
         <TopSelling />
         <CustomerReviews />
+         <img
+                    src={o2plant}
+                    alt={'o2'}
+                    className="m-[auto] h-[166px] object-cover"
+                  />
         <O2Plants />
         <Footer />
       </div>

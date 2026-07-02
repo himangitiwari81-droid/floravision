@@ -2,7 +2,7 @@ import o2plant from "../assets/images/o2plant.png";
 
 function O2Plants() {
   return (
-    <section className="py-24 text-white">
+    <section className="pt-[0] py-24 text-white">
       <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-[40px] p-10 flex flex-col lg:flex-row items-center justify-between gap-10">
 
         {/* Left Side */}
