@@ -1,70 +1,161 @@
-# Getting Started with Create React App
+# FloraVision - Plant E-commerce UI
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+FloraVision is a modern, responsive, and pixel-perfect Plant E-commerce website UI built using **React.js and Tailwind CSS**.  
+This project is a complete **Figma-to-code frontend implementation** focused on UI accuracy, reusable components, and responsive design.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
+https://your-live-link.vercel.app
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🎯 Project Goal
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+To recreate a professional Figma design with:
 
-### `npm test`
+- Pixel-perfect UI accuracy  
+- Fully responsive layout (320px – 1440px)  
+- Clean and reusable React components  
+- Smooth animations and hover effects  
+- Modern e-commerce user experience  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- React.js  
+- Tailwind CSS  
+- JavaScript (ES6+)  
+- HTML5 & CSS3  
+- Lucide React Icons  
+- Git & GitHub  
+- Vercel (Deployment)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📄 Project Sections
 
-### `npm run eject`
+### 🧭 Navbar
+- Logo (FloraVision branding)
+- Navigation links (Home, Product Type, More, Contact)
+- Search, Cart, User icons
+- Responsive mobile hamburger menu
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🌿 Hero Section
+- Main heading: “Earth’s Exhale”
+- Description text
+- CTA buttons (Buy Now, Live Demo)
+- Glassmorphism plant card
+- Hero plant image
+- Customer review card
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🌱 Trending Plants Section
+- Two featured plant cards
+- Alternating layout design
+- Image, price, description, and CTA button
+- Hover effects
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 💰 Top Selling Plants Section
+- 6 product grid cards
+- Plant image, name, price
+- Hover scale animation
+- Clean and structured UI
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### ⭐ Customer Reviews Section
+- 3 testimonial cards
+- Avatar, name, rating, review text
+- Modern card design with hover effects
 
-## Learn More
+### 🌿 O₂ Plants Section
+- Oxygen-rich plant highlight section
+- Image + description + CTA button
+- Responsive flex layout
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🔻 Footer Section
+- Brand logo and description
+- Social media links
+- Quick links section
+- Email newsletter subscription form
+- Copyright footer text
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🧩 Components Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Reusable React components used:
 
-### Analyzing the Bundle Size
+- Navbar  
+- Hero  
+- TrendingPlants  
+- TopSelling  
+- CustomerReviews  
+- O2Plants  
+- Footer  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Each component is:
+- Modular  
+- Reusable  
+- Cleanly structured  
+- Fully responsive  
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📱 Responsiveness
 
-### Advanced Configuration
+- Mobile: 320px+  
+- Tablet: 768px+  
+- Desktop: 1440px  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+✔ Fully responsive design  
+✔ Grid + Flex layout system  
+✔ No overflow issues  
+✔ Maintains Figma structure across devices  
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🎨 UI/UX Design
 
-### `npm run build` fails to minify
+- Dark green theme (#132315)  
+- Glassmorphism effects (Hero section)  
+- Clean card-based layout  
+- Smooth hover transitions  
+- Modern plant e-commerce UI  
+- Pixel-perfect spacing & typography  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## ⚡ Interactivity
+
+- Navigation links functional  
+- Hover effects on cards and buttons  
+- CTA buttons clickable  
+- Smooth transitions  
+- Mobile responsive menu  
+
+---
+
+## ♿ Accessibility & Performance
+
+- Semantic HTML structure  
+- Alt text for images  
+- Keyboard navigation support  
+- Focus states for accessibility  
+- Optimized layout and assets  
+
+---
+
+## 📦 Installation & Setup
+
+```bash
+# Clone repository
+git clone https://github.com/your-username/floravision.git
+
+# Navigate project
+cd floravision
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
